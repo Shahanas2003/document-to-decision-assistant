@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Runtime data
+uploads/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated evaluation artifacts
+evaluation/results/*_briefing.txt
+evaluation/results/*_result.json
+evaluation/results/evaluation_timings.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and local OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

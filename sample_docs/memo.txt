@@ -1,0 +1,38 @@
+To: everyone i think? maybe just core team
+From: karthik (me)
+re: the new client onboarding thing we discussed
+
+ok so following up from tuesday's call which half of you missed anyway
+
+priya said we're going ahead with the new onboarding portal. this is confirmed 
+i think. she mentioned it needs to be live before the Q3 client intake which 
+is sometime in july. nobody gave an exact date.
+
+vinod from tech needs to build the backend. he said he can start once the 
+design is signed off. ananya is doing the design but she hasn't started yet 
+because apparently she's waiting for the brand guidelines from marketing. 
+marketing hasn't sent them. nobody knows when they will.
+
+compliance has to review the data collection forms before we go live. this is 
+non negotiable apparently. if they don't sign off we literally cannot launch. 
+suresh handles compliance but he's been on leave and nobody knows when he's back.
+
+the old onboarding process has issues. clients keep dropping off at the document 
+upload step. someone mentioned 40% drop rate but i don't know if that's accurate. 
+either way it's bad.
+
+there's also the question of migrating existing client data. someone said IT 
+should handle it. ravi from IT said he wasn't told about this and would need 
+at least 3 weeks once he gets the spec. nobody has written the spec.
+
+training for the client success team needs to happen before go live. meera 
+heads that team. she said she needs 2 weeks notice minimum to schedule sessions.
+
+budget hasn't been approved yet. finance needs to sign off. without that 
+vinod can't get the cloud hosting sorted.
+
+i think that's everything. let me know if i missed something. also does anyone 
+know if we're still doing the pilot with 3 clients first or going straight 
+to full launch? priya mentioned both at different times.
+
+karthik

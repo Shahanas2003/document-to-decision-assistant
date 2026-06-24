@@ -1,0 +1,143 @@
+{
+  "memo": {
+    "decisions": [
+      "go ahead with the new onboarding portal",
+      "portal must be live before Q3 client intake",
+      "Vinod builds backend",
+      "Ananya handles design",
+      "compliance reviews data collection forms",
+      "training before go live"
+    ],
+    "owners": [
+      "Priya",
+      "Vinod",
+      "Ananya",
+      "Marketing",
+      "Suresh",
+      "Ravi",
+      "Meera",
+      "Finance"
+    ],
+    "deadlines": [
+      "before Q3 client intake",
+      "after design sign off",
+      "before go live",
+      "at least 3 weeks after spec",
+      "2 weeks notice before training",
+      "soon"
+    ],
+    "risks": [
+      "no exact Q3 intake date",
+      "brand guidelines delayed",
+      "compliance review delayed because Suresh on leave",
+      "data migration ownership or spec unclear",
+      "budget not approved",
+      "pilot or full launch unclear"
+    ]
+  },
+  "notes": {
+    "decisions": [
+      "go with cloud migration",
+      "Ravi handles infrastructure setup",
+      "Sneha signs budget",
+      "legal review before go live",
+      "Arjun team handles development",
+      "Diya handles QA testing",
+      "Rohan handles marketing campaign",
+      "weekly updates every Friday"
+    ],
+    "owners": [
+      "Priya",
+      "Ravi",
+      "Sneha",
+      "Legal",
+      "Arjun's team",
+      "Diya",
+      "Rohan"
+    ],
+    "deadlines": [
+      "May 15 legal review",
+      "Ravi starts soon",
+      "June 15 development",
+      "July 10 QA testing",
+      "3 weeks before launch marketing",
+      "July 31 launch",
+      "weekly updates every Friday"
+    ],
+    "risks": [
+      "Sneha budget approval delay shifts timeline",
+      "unclear AWS or GCP infrastructure choice",
+      "old servers security issue",
+      "legal misses May 15 app store submission",
+      "aggressive development deadline"
+    ]
+  },
+  "transcript": {
+    "decisions": [
+      "replace old system with shared dashboard",
+      "analytics approve reporting fields before Nimisha starts",
+      "premium queue migration before full rollout",
+      "full rollout needs QA cycle",
+      "Rohit team handles auto tagging",
+      "content team rewrites canned responses",
+      "training before agents switch",
+      "timeline end of sprint"
+    ],
+    "owners": [
+      "James",
+      "Nimisha",
+      "Analytics Team",
+      "Raj",
+      "Data Team",
+      "Rohit",
+      "Content Team",
+      "L&D or Support Leads"
+    ],
+    "deadlines": [
+      "premium queue migration before rollout",
+      "analytics approval before Nimisha starts",
+      "data access before analytics approval",
+      "category definitions locked before auto tagging",
+      "canned responses before rollout",
+      "training before agents switch",
+      "full QA cycle before full rollout",
+      "end of sprint"
+    ],
+    "risks": [
+      "analytics delay delays dashboard",
+      "unclear training ownership",
+      "quality drop during mixed templates transition",
+      "category definitions keep changing",
+      "data access dependency"
+    ]
+  },
+  "sample_email": {
+    "decisions": [
+      "migrate on premise servers to Google Cloud Platform",
+      "James leads migration",
+      "Sarah ensures VPN access",
+      "finance releases emergency budget",
+      "migration before annual audit"
+    ],
+    "owners": [
+      "James",
+      "Sarah",
+      "Finance team",
+      "Department leads"
+    ],
+    "deadlines": [
+      "immediately",
+      "before migration begins",
+      "before annual audit",
+      "next month",
+      "this week"
+    ],
+    "risks": [
+      "outdated unsupported servers",
+      "delay increases security vulnerabilities",
+      "missing audit window causes compliance penalties",
+      "VPN access not configured",
+      "emergency budget not released"
+    ]
+  }
+}

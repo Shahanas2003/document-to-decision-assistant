@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document-to-Decision Assistant</title>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <div>
+          <p class="brand-name">Document-to-Decision Assistant</p>
+          <p class="brand-sub">Intelligent document analysis</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Application sidebar">
+      <nav class="side-nav">
+        <a class="side-link" href="#resultsSection">
+          <span class="side-icon" aria-hidden="true">□</span>
+          <span>Document Briefing</span>
+        </a>
+        <a class="side-link active" href="#uploadSection">
+          <span class="side-icon" aria-hidden="true">↑</span>
+          <span>Upload Document</span>
+        </a>
+      </nav>
+
+    </aside>
+
+    <main>
+
+    <!-- Upload -->
+    <section class="upload-section" id="uploadSection">
+      <div class="upload-box" id="uploadBox">
+        <div class="upload-icon">&uarr;</div>
+        <p class="upload-title">Drop your document here</p>
+        <p class="upload-sub">PDF &middot; DOCX &middot; EML &middot; TXT</p>
+        <label class="upload-btn" for="fileInput">Choose File</label>
+        <input type="file" id="fileInput" accept=".pdf,.docx,.eml,.txt" hidden/>
+        <p class="file-name" id="fileName">No file selected</p>
+        <button class="process-btn" id="processBtn" disabled>
+          Analyse Document
+        </button>
+      </div>
+    </section>
+
+    <!-- Loading -->
+    <section class="loading-section hidden" id="loadingSection">
+      <div class="loader-ring"></div>
+      <p class="loading-text">Analysing your document</p>
+      <div class="loading-steps">
+        <div class="step" id="step1">Reading document</div>
+        <div class="step" id="step2">Extracting decisions</div>
+        <div class="step" id="step3">Identifying owners</div>
+        <div class="step" id="step4">Finding deadlines</div>
+        <div class="step" id="step5">Analysing risks</div>
+        <div class="step" id="step6">Generating briefing</div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="results-section hidden" id="resultsSection">
+
+      <div class="results-header">
+        <div class="results-left">
+          <h1 class="results-title">Document Briefing</h1>
+          <span class="badge" id="statusBadge">Complete</span>
+        </div>
+      </div>
+      <p class="results-sub">Extracted and structured from your uploaded document</p>
+      <div class="header-rule"></div>
+
+      <!-- Summary -->
+      <div class="card hidden" id="summaryCard">
+        <div class="card-label">Summary</div>
+        <div class="card-body" id="summaryBody"></div>
+      </div>
+
+      <!-- Decision + Risk side by side -->
+      <div class="two-col">
+        <div class="card hidden" id="decisionCard">
+          <div class="card-label">Decision</div>
+          <div class="card-body" id="decisionBody"></div>
+        </div>
+        <div class="card hidden" id="risksCard">
+          <div class="card-label">Risk Assessment</div>
+          <div class="card-body" id="risksBody"></div>
+        </div>
+      </div>
+
+      <!-- Action Plan -->
+      <div class="card hidden" id="actionCard">
+        <div class="card-label">Action Plan</div>
+        <div class="card-body" id="actionBody"></div>
+      </div>
+
+      <!-- Next Steps -->
+      <div class="card hidden" id="startCard">
+        <div class="card-label">Recommended Next Steps</div>
+        <div class="card-body" id="startBody"></div>
+      </div>
+
+      <!-- Missing -->
+      <div class="card hidden" id="missingCard">
+        <div class="card-label">Missing Information</div>
+        <div class="card-body" id="missingBody"></div>
+      </div>
+
+      <!-- Approval -->
+      <div class="approval-bar">
+        <p class="approval-label">Review this action plan</p>
+        <div class="approval-btns">
+          <button class="btn-approve" id="approveBtn">Approve</button>
+          <button class="btn-refine" id="refineBtn">Refine</button>
+          <button class="download-btn hidden" id="downloadBtn">
+            &darr; Download DOCX
+          </button>
+        </div>
+
+        <div class="refine-panel hidden" id="refineBox">
+          <p class="refine-hint">
+            Add missing context or corrections to improve the output
+          </p>
+          <textarea
+            id="refineText"
+            placeholder="e.g. The deadline is April 30. John is from DevOps."
+            rows="3"
+          ></textarea>
+          <button class="btn-regen" id="regenerateBtn">Regenerate</button>
+        </div>
+
+        <div class="regen-status hidden" id="regenerating">
+          <span class="dot-pulse"></span>
+          Regenerating briefing...
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Success -->
+    <section class="success-section hidden" id="successSection">
+      <div class="success-card">
+        <div class="success-check">&#10003;</div>
+        <h2 id="successTitle">Action Plan Approved</h2>
+        <p id="successMsg">Saved to your outputs folder.</p>
+        <button class="btn-new" id="newDocBtn">Analyse Another Document</button>
+      </div>
+    </section>
+
+    </main>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

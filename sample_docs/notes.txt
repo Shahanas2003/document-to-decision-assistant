@@ -1,0 +1,32 @@
+ok so from yesterday's call -- we're going with the cloud migration. priya said 
+so. not sure if that's final final but everyone seemed to agree i think
+
+ravi needs to do the infra stuff. he mentioned AWS but also said maybe GCP?? 
+nobody confirmed. he's supposed to start "soon" -- whatever that means
+
+there was something about budget, sneha has to sign off before anything can 
+actually start. she was on mute for half the call so idk if she even heard
+
+legal needs to review before we go live. compliance thing. may 15 was mentioned 
+but i wrote that down wrong possibly -- could be may 51?? lol obviously may 15
+
+arjun's team doing the actual development. six people i think. or five. 
+deadline june 15 but arjun said that's "aggressive" and winked
+
+QA -- diya. testing by july 10. she needs arjun to finish first obviously
+
+marketing wants 3 weeks before launch for campaign. rohan's handling it. 
+launch is supposed to be july 31 but that depends on literally everything above
+
+risks: nobody said this explicitly but if sneha doesn't approve fast, 
+ravi can't order the servers, arjun can't start, everything shifts
+
+also three of our servers are super old. someone mentioned this. 
+security thing. forgot who said it
+
+oh and legal -- if they miss may 15 apple and google won't accept the app. 
+that's a hard deadline apparently. very hard.
+
+weekly updates every friday starting now. priya's call.
+
+that's mostly it i think. someone else might have notes too

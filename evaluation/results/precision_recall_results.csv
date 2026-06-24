@@ -1,0 +1,17 @@
+document,category,expected,extracted,correct,precision,recall,f1
+memo,decisions,6,8,6,0.75,1.0,0.857
+memo,owners,8,10,8,0.8,1.0,0.889
+memo,deadlines,6,9,2,0.222,0.333,0.267
+memo,risks,6,5,5,1.0,0.833,0.909
+notes,decisions,8,8,7,0.875,0.875,0.875
+notes,owners,7,7,7,1.0,1.0,1.0
+notes,deadlines,7,6,6,1.0,0.857,0.923
+notes,risks,5,5,4,0.8,0.8,0.8
+transcript,decisions,8,7,7,1.0,0.875,0.933
+transcript,owners,8,7,7,1.0,0.875,0.933
+transcript,deadlines,8,8,7,0.875,0.875,0.875
+transcript,risks,5,4,3,0.75,0.6,0.667
+sample_email,decisions,5,5,5,1.0,1.0,1.0
+sample_email,owners,4,4,4,1.0,1.0,1.0
+sample_email,deadlines,5,3,2,0.667,0.4,0.5
+sample_email,risks,5,5,4,0.8,0.8,0.8
